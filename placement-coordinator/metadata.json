@@ -1,0 +1,6 @@
+{
+  "name": "Placement Coordinator",
+  "description": "An intelligent college placement helper providing student profile tracking, automated eligibility checking, AI resume review, interview preparation, skill gap analysis, email generation, and career guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
